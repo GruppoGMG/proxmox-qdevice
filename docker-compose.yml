@@ -1,7 +1,7 @@
 services:
   qnetd:
     container_name: proxmox-qdevice
-    image: bcleonard/proxmox-qdevice:latest
+    image: bcleonard/proxmox-qdevice:2.0
     build: .
     ports:
       - "172.18.110.118:22:22"
